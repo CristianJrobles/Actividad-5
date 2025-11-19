@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exploradores del Cuerpo Humano</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <div class="container">
+        <div class="header">
+            <h1>🔬 Exploradores del Cuerpo Humano 🧬</h1>
+            <p>¡Aprende sobre los sistemas de tu cuerpo!</p>
+        </div>
+
+        <div class="score-board">
+            <div class="score-item">
+                ⭐ Puntaje: <span id="score">0</span>
+            </div>
+            <div class="score-item">
+                📊 Pregunta: <span id="current">1</span>/<span id="total">10</span>
+            </div>
+        </div>
+
+        <div class="progress-bar">
+            <div class="progress-fill" id="progressFill">0%</div>
+        </div>
+
+        <div class="game-area">
+            <div id="questionArea">
+                <div class="question-section">
+                    <div class="question-header">
+                        <div class="system-icon" id="systemIcon">🫀</div>
+                        <div class="question-text" id="questionText"></div>
+                    </div>
+                    <div class="options-grid" id="optionsGrid"></div>
+                    <div class="feedback" id="feedback"></div>
+                    <button class="next-btn" id="nextBtn" onclick="nextQuestion()">Siguiente Pregunta ➡️</button>
+                </div>
+            </div>
+
+            <div class="final-screen" id="finalScreen">
+                <h2>🎉 ¡Felicitaciones! 🎉</h2>
+                <p style="font-size: 1.5em; color: #333; margin: 20px 0;">¡Has completado el desafío!</p>
+                <div class="final-stats">
+                    <div>⭐ Puntaje Final: <span id="finalScore"></span>/100</div>
+                    <div style="margin-top: 15px;">✅ Respuestas Correctas: <span id="correctAnswers"></span>/10</div>
+                </div>
+                <button class="restart-btn" onclick="restartGame()">🔄 Jugar de Nuevo</button>
+            </div>
+        </div>
+    </div>
+
+
+
+     <script src="script.js"></script>
+    
+</body>
+</html>
